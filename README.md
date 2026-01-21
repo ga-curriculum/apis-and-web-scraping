@@ -68,8 +68,27 @@ Understanding how to retrieve data programmatically allows analysts to:
 
 - Automate data collection  
 - Work with up-to-date information  
-- Scale analyses beyond static files  
+- Scale analyses beyond static files
+  
+### Conceptual Data Acquisition Workflow
 
+```mermaid
+flowchart LR
+  A[External Data Sources] --> B[APIs]
+  A --> C[Web Pages / HTML]
+
+  B --> D[Requests Library]
+  C --> E[BeautifulSoup]
+
+  D --> F[Raw JSON Data]
+  E --> G[Extracted Text / Tables]
+
+  F --> H[Store Raw Data]
+  G --> H[Store Raw Data]
+
+  H --> I[Pandas DataFrame]
+  I --> J[EDA & Analysis]
+```
 ---
 
 ## Retrieving Structured Data via APIs
