@@ -1,69 +1,202 @@
-# Module Name
+# Module 8 — APIs and Web Scraping
 
-**Session Time:** # minutes
+**Session Time:** 120 minutes
 
 ---
 
 ## Prerequisites
-* Pre-req here
-* Pre-req here
-* Please put n/a if none are needed
+
+- Python fundamentals (functions, control flow)
+- Working with Pandas DataFrames
+- Basic understanding of HTTP concepts (requests, responses)
+- Comfort working in Jupyter Notebooks
+- Completion of **Module 7 — Scientific Computing with SciPy**
 
 ---
 
-## Table of Contents 
+## Session Breakdown
 
-1. Title of Section - link directly
-2. Title of Section - link directly
-3. Title of Section - link directly
-4. etc.
+| Segment | Topic                                           | Duration (minutes) |
+|--------:|--------------------------------------------------|--------------------|
+| 1       | Introduction to Data Acquisition                 | 10                 |
+| 2       | Retrieving Data via APIs (Requests)              | 25                 |
+| 3       | API Authentication & Pagination                  | 15                 |
+| 4       | Web Scraping with BeautifulSoup                  | 20                 |
+| 5       | Ethical & Legal Considerations                   | 10                 |
+| 6       | Storing Raw Data for Analysis                    | 10                 |
+|         | **Lab — Retrieving Data via APIs and Web Scraping** | **30**             |
 
 ---
 
 ## Learning Objectives
 
 By the end of this module, you'll be able to:
-- Learning objectives #1
-- Learning objective #2
-- etc.
+
+- Retrieve structured data from APIs using the Requests library  
+- Authenticate API requests and handle common response formats  
+- Extract and parse HTML content using BeautifulSoup  
+- Store raw data for later analysis in reproducible project structures  
+- Apply ethical and legal best practices when collecting web data  
 
 ---
 
-## What You Will Learn 
+## What You Will Learn
 
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs.
+In this module, you move **upstream in the data pipeline** — from analysing existing datasets to **collecting data from external sources**.
 
----
+Real-world analytics rarely start with clean CSV files. Instead, data often comes from:
 
-## Theory Section Title
+- REST APIs  
+- Public web pages  
+- Online services and platforms  
 
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
-
----
-
-## Theory Section Title
-
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
+You’ll learn how to **programmatically retrieve data**, prepare it for analysis, and store it responsibly for downstream processing with Pandas.
 
 ---
 
-## Theory Section Title
+## Introduction to Data Acquisition
 
-Content goes here // continue until you reach the end. Include examples, tables, images (when needed), and code practice / follow alongs. 
+Data acquisition is the process of **collecting raw data from external systems**.
+
+Common sources include:
+
+- APIs exposed by services and platforms  
+- Public websites and HTML pages  
+- Open data portals  
+
+Understanding how to retrieve data programmatically allows analysts to:
+
+- Automate data collection  
+- Work with up-to-date information  
+- Scale analyses beyond static files  
 
 ---
 
-## Wrap-Up Reflection 
-- Reflection question #1
-- Reflection question #2
-- Reflection question #3
+## Retrieving Structured Data via APIs
+
+APIs (Application Programming Interfaces) allow systems to communicate in a structured way.
+
+Using the `requests` library, you can:
+
+- Send HTTP requests (GET, POST)
+- Receive structured responses (JSON)
+- Handle status codes and errors
+
+Typical API workflows include:
+
+- Sending a request to an endpoint  
+- Parsing the JSON response  
+- Converting results into a Pandas DataFrame  
+
+APIs are one of the **most common data sources** in modern analytics workflows.
 
 ---
 
-## Resources 
+## API Authentication and Pagination
 
-- Include links to important resources the learners can reference
-- Link
-- Link
-- Link
-- etc. 
+Many APIs require **authentication** to control access.
+
+Common methods include:
+
+- API keys  
+- Tokens passed via headers  
+- OAuth-based authentication  
+
+APIs may also **paginate results**, meaning data is returned in chunks.
+
+Understanding how to:
+
+- Pass credentials securely  
+- Loop through paginated responses  
+
+is essential for collecting complete datasets reliably.
+
+---
+
+## Web Scraping with BeautifulSoup
+
+Not all data is available via APIs.
+
+Web scraping allows you to extract information directly from **HTML pages**.
+
+With BeautifulSoup, you can:
+
+- Parse HTML documents  
+- Locate elements using tags, classes, or IDs  
+- Extract text, links, and tables  
+
+Web scraping is especially useful when:
+
+- No API exists  
+- Data is publicly available on web pages  
+
+---
+
+## Ethical and Legal Scraping Practices
+
+Just because data is accessible does not mean it should be collected indiscriminately.
+
+When scraping data, always consider:
+
+- Website terms of service  
+- robots.txt rules  
+- Request frequency (rate limiting)  
+- Personal or sensitive data  
+
+Ethical data collection ensures:
+
+- Legal compliance  
+- Respect for data owners  
+- Sustainable and professional analytics practices  
+
+---
+
+## Storing Raw Data for Analysis
+
+Data collected from APIs or web pages should be stored **before transformation**.
+
+Best practices include:
+
+- Saving raw responses (JSON, HTML, CSV)  
+- Keeping raw and processed data separate  
+- Documenting data sources and collection dates  
+
+Storing raw data ensures your analysis is:
+
+- Reproducible  
+- Auditable  
+- Easy to reprocess if assumptions change  
+
+---
+
+## Optional AI Reflection Prompt
+
+Using an AI assistant of your choice, ask:
+
+> **“What are the key risks and responsibilities when collecting data from APIs and websites?”**
+
+Use the response to reflect on how ethical considerations influence technical decisions in data projects.
+
+---
+
+## Wrap-Up Reflection
+
+- Why is data acquisition a critical step in analytics workflows?  
+- When should APIs be preferred over web scraping?  
+- How do ethical considerations shape how data is collected and stored?  
+
+---
+
+## Resources
+
+- **Requests Documentation**  
+  https://requests.readthedocs.io/en/latest/
+
+- **BeautifulSoup Documentation**  
+  https://www.crummy.com/software/BeautifulSoup/bs4/doc/
+
+- **MDN — HTTP Overview**  
+  https://developer.mozilla.org/en-US/docs/Web/HTTP/Overview
+
+- **Real Python — Web Scraping**  
+  https://realpython.com/beautiful-soup-web-scraper-python/
