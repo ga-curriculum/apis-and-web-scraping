@@ -17,6 +17,9 @@ You will learn how to authenticate requests, extract structured information, and
 This lab mirrors how analysts and data scientists source data outside traditional files.
 
 ---
+> **Note:** This is a **starter lab**.  
+> Local **stub files** are included in the `data/` folder so the lab can be completed even if a live API is unavailable or external data changes.
+---
 
 ## Learning Objectives
 
@@ -137,6 +140,10 @@ Before finalising your work, reflect on:
 Ethical data collection is a core professional responsibility.
 
 ---
+External data sources can change over time (schemas, availability, rate limits).  
+Always validate inputs, handle missing fields gracefully, and design workflows that assume change.
+
+---
 ### Version Control and Submission
 
 From your project directory, initialise a Git repository and commit your work:
@@ -152,6 +159,10 @@ Create a GitHub repository and push your work:
 git branch -M main
 git push -u origin main
 ```
+---
+> **Important:** When working with live external data, results may vary between runs.  
+> Focus on the **process** (requesting, parsing, validating, and storing data), not on matching exact output values.
+
 ---
 ## Tips for Success
 
