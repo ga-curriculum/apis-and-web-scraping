@@ -176,8 +176,9 @@ With BeautifulSoup, you can:
 Web scraping is especially useful when:
 
 - No API exists  
-- Data is publicly available on web pages  
-
+- Data is publicly available on web pages
+  
+![BeautifulSoup](assets/soup.png)
 ---
 ## When Is Web Scraping Useful?
 
