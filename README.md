@@ -90,6 +90,35 @@ flowchart LR
   I --> J[EDA & Analysis]
 ```
 ---
+What Is an API?
+---------------
+
+An **API (Application Programming Interface)** allows different systems to communicate in a **structured and predictable way**.
+
+Instead of manually downloading files or copying data from websites, APIs let you:
+
+*   Request specific data
+    
+*   Receive machine-readable responses
+    
+*   Integrate data directly into your analysis workflows
+    
+
+Most modern APIs return data in **JSON format**.
+
+![API MODEL](assets/RESTAPIMODEL_M8.png)
+
+---
+### Typical API Workflow
+
+1. Send an HTTP request (GET)
+2. Receive a response with a status code
+3. Parse JSON into Python objects
+4. Convert results into a Pandas DataFrame
+
+Using `requests`, you'll practice this workflow end to end.
+
+---
 
 ## Retrieving Structured Data via APIs
 
@@ -149,6 +178,32 @@ Web scraping is especially useful when:
 - No API exists  
 - Data is publicly available on web pages  
 
+---
+## When Is Web Scraping Useful?
+
+- No API exists
+- Data is publicly available on web pages
+- Information is embedded in page structure
+
+---
+
+## APIs vs Web Scraping — When to Use Which?
+```mermaid
+flowchart TB
+  A[Need External Data] --> B{Is there an API?}
+  B -- Yes --> C[Use API]
+  B -- No --> D[Consider Web Scraping]
+  D --> E[Check legality & ethics]
+```
+
+**Rule of thumb:**  
+If an API exists, prefer the API.
+
+APIs are usually:
+
+- More stable
+- Better documented
+- Legally safer
 ---
 
 ## Ethical and Legal Scraping Practices
