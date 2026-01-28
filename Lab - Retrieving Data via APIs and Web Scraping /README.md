@@ -1,4 +1,4 @@
-# Lab — Retrieving Data via APIs and Web Scraping  
+# Lab: Retrieving Data via APIs and Web Scraping  
 **Module 8 — APIs and Web Scraping**
 
 **Estimated Time:** 30 minutes
